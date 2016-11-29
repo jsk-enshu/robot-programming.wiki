@@ -5,6 +5,9 @@
   `sudo apt-get install ros-indigo-kobuki-dashboard`
 - kobuki_msg, roseus, などなどがない<br>
   `source ~/catkin_ws/devel/setup.bash`
+- バッテリーの残量はどのtopicを見ればよい？<br>
+　/mobile_base/sensors/core
+
 
 # 第二回
 - 複数PC接続がうまくいかないとき  
@@ -18,8 +21,6 @@
     - rossetipが動かない人もいるので、もし上記のようになってなければ（例えば）遠隔PCは  
     `rossetip 192.168.1.101`
     をかくとよい  
-- 無線の調子が悪い  
-    Fn+F5を２回押してネットワークマネージャを再起動  
 - roscoreなどに関する注意  
     今使おうとしているネットワークが，roscoreと同じネットワークか確認（roscoreがDSISYA_A1起動時にあがってたら使うネットワークもDAISYA_A1にする）  
     同じネットワークにroscoreがないと，通信ができない(他のＲＯＳノードがいきているときにroscoreをkillしてもだめ）  
