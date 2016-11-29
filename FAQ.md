@@ -1,10 +1,10 @@
 #  第一回
-- wstoolがない<br>
-  `sudo apt-get install python-wstool`
 - catkin buildでdynamixel-controllers.cmakeとかでエラーがでる<br>
   `sudo apt-get install ros-indigo-dynamixel-controllers`
 - kobuki_dashboardがない<br>
   `sudo apt-get install ros-indigo-kobuki-dashboard`
+- kobuki_msg, roseus, などなどがない<br>
+  `source ~/catkin_ws/devel/setup.bash`
 
 # 第二回
 - 複数PC接続がうまくいかないとき  
