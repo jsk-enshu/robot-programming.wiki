@@ -1,6 +1,4 @@
 #  第一回
-- catkin buildでdynamixel-controllers.cmakeとかでエラーがでる<br>
-  `sudo apt-get install ros-indigo-dynamixel-controllers`
 - kobuki_dashboardがない<br>
   `sudo apt-get install ros-indigo-kobuki-dashboard`
 - kobuki_msg, roseus, などなどがない<br>
