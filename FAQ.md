@@ -36,11 +36,6 @@
     (復帰方法2)過負荷などの原因がなくなったのを確認して、(send *ri* :servo-on-all)を実行（*ri*があるときは、オススメの復帰方法）
 
 # 第三回
-- 19p
- 逆運動学など。概ね例３のrotation-axis => 概ね例２のrotation-axis
- rotation-axis nilがおすすめ
-- 19p
- 逆運動学の例２が２個ある＝＞２個目がいらない
 - .emacsにかくと便利
  ```
 (require 'paren)  
