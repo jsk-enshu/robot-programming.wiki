@@ -9,21 +9,31 @@
 
 # 第二回
 - 複数PC接続がうまくいかない
-- ipの設定を確認する
-    例：車載PC, 192.168.1.100, 遠隔PC, 192.168.1.101のとき  
-    - 車載  
-    ROS_MASTER_URIがhttp://localhost:11311  
-    ROS_IP,ROS_HOSTNAME が 192.168.1.100  
-    - 遠隔  
-    ROS_MASTER_URIがhttp://192.168.1.100:11311  
-    ROS_IP,ROS_HOSTNAME が 192.168.1.101  
-    - rossetipが動かない人もいるので、もし上記のようになってなければ（例えば）遠隔PCは  
-    `rossetip 192.168.1.101`
-    をかくとよい  
+    - ipの設定を確認する. 環境変数ROS_MASTER_URI, ROS_IP, ROS_HOSTNAMEを確認. 
+    - 例：車載PC, 192.168.1.100, 遠隔PC, 192.168.1.101のとき  
+        - 車載  
+        ROS_MASTER_URIがhttp://192.168.1.100:11311  
+        ROS_IP,ROS_HOSTNAME が 192.168.1.100  
+        - 遠隔  
+        ROS_MASTER_URIがhttp://192.168.1.100:11311  
+        ROS_IP,ROS_HOSTNAME が 192.168.1.101  
+    - 上記設定は、rossetip, rossetmasterコマンドでも設定できる.  
+        - rossetip: ROS_IP, ROS_HOSTNAMEを自身のipアドレスに設定.
+        - rossetmaster: ROS_MASTER_URIを引数のアドレスに設定.
+    ```
+    rossetip
+    rossetmaster 192.168.1.100
+    ```
 - roscoreなどに関する注意  
     今使おうとしているネットワークが，roscoreと同じネットワークか確認（roscoreがDSISYA_A1起動時にあがってたら使うネットワークもDAISYA_A1にする）  
     同じネットワークにroscoreがないと，通信ができない(他のＲＯＳノードがいきているときにroscoreをkillしてもだめ）  
     roscoreを明示的に起動しないと，最初のroslaunchがroscoreを起動する．なので，最初のroslaunchをkillするとroscoreをkillすることになるので，これも通信できない  
+
+- Dynamixelモータに関するトラブルシューティング
+    - サーボモータの赤いランプが点滅する  
+    (原因)過負荷・過電流などの原因で、サーボモータがエラー符号を出して、自動でサーボを切る  
+    (復帰方法1)launchを落とし、基板の電源を切り(turtlebot電源を落とす)、再起動するとエラー符号が直る.
+    (復帰方法2)過負荷などの原因がなくなったのを確認して、(send *ri* :servo-on-all)を実行（*ri*があるときは、オススメの復帰方法）
 
 # 第三回
 - 19p
@@ -31,13 +41,6 @@
  rotation-axis nilがおすすめ
 - 19p
  逆運動学の例２が２個ある＝＞２個目がいらない
-
-- Dynamixelモータに関するトラブルシューティング
-    - サーボモータの赤いランプが点滅する  
-    (原因)過負荷・過電流などの原因で、サーボモータがエラー符号を出して、自動でサーボを切る  
-    (復帰方法1)launchを落とし、基板の電源をきり(turtlebot電源を落とす)、再起動するとエラー符号がなおってる  
-    (復帰方法2)過負荷などの原因がなくなったのを確認して、(send *ri* :servo-on-all)を実行（*ri*があるときは、オススメの復帰方法）  
-
 - .emacsにかくと便利
  ```
 (require 'paren)  
