@@ -3,8 +3,8 @@
   `sudo apt-get install ros-indigo-kobuki-dashboard`
 - kobuki_msg, roseus, などなどがない<br>
   `source ~/catkin_ws/devel/setup.bash`
-- バッテリーの残量はどのtopicを見ればよい？<br>
-　/mobile_base/sensors/core
+- バッテリーの残量はどのtopicを見ればよい？ (https://github.com/jsk-enshu/robot-programming/issues/146)  
+　`/mobile_base/sensors/core`
 
 
 # 第二回
