@@ -77,21 +77,5 @@
     - Euslispのプログラム  
         - boxesの部分をboxes_redやboxes_blueに修正して起動する
 
-- No such file or directory: u'/opt/ros/indigo/share/turtlebot_navigation/launch/includes/amcl.launchというエラー
-```
-$ roslaunch dxl_armed_turtlebot dxl_armed_turtlebot_navigation.launch 
-... logging to /home/mech-user/.ros/log/4c441b7a-b609-11e6-89f5-e8b1fce9936e/roslaunch-test1-pc-3821.log
-Checking log directory for disk usage. This may take awhile.
-Press Ctrl-C to interrupt
-Done checking log file disk usage. Usage is <1GB.
-
-while processing /opt/ros/indigo/share/turtlebot_navigation/launch/includes/amcl.launch.xml:
-Invalid roslaunch XML syntax: [Errno 2] No such file or directory: u'/opt/ros/indigo/share/turtlebot_navigation/launch/includes/amcl.launch.
-```
-
-~/catkin_ws/src/robot-programming で
-```
-git pull origin master
-rosdep install --from-paths . --ignore-src
-```
-とする。
+- No such file or directory: u'/opt/ros/indigo/share/turtlebot_navigation/launch/includes/amcl.launchというエラー  
+https://github.com/jsk-enshu/robot-programming/issues/147
