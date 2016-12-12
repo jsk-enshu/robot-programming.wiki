@@ -35,7 +35,7 @@
     復帰方法1: launchを落とし、基板の電源を切り(turtlebot電源を落とす)、再起動するとエラー符号が直る.  
     復帰方法2: 過負荷などの原因がなくなったのを確認して、(send *ri* :servo-on-all)を実行（*ri*があるときは、オススメの復帰方法）  
 
-- ps3コントローラを使った際のハマりポイントと対策
+- ps3コントローラを使った際のハマりポイントと対策 (https://github.com/jsk-enshu/robot-programming/issues/158)
     1. PC自体のbluetoothが死んでいる  
 以前の演習でbluetoothを使った際にも接続が悪かったPCでコントローラを使おうとしたところ、全くつながらなかった。
 
