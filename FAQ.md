@@ -4,7 +4,7 @@
 - kobuki_msg, roseus, などなどがない<br>
   `source ~/catkin_ws/devel/setup.bash`
 - バッテリーの残量はどのtopicを見ればよい？ (https://github.com/jsk-enshu/robot-programming/issues/146)  
-　`/mobile_base/sensors/core`
+  `/mobile_base/sensors/core`
 
 
 # 第二回
