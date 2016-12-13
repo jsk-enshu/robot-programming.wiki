@@ -77,5 +77,4 @@
     - Euslispのプログラム  
         - boxesの部分をboxes_redやboxes_blueに修正して起動する
 
-- No such file or directory: u'/opt/ros/indigo/share/turtlebot_navigation/launch/includes/amcl.launchというエラー  
-https://github.com/jsk-enshu/robot-programming/issues/147
+
