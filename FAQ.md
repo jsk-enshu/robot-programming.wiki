@@ -80,3 +80,5 @@
 #その他
 - cam_shift.launchを上げて10秒くらいすると画面が暗くなる
   - https://github.com/jsk-enshu/robot-programming/issues/108
+- camshift.launchが立ち上がらない
+  - https://github.com/jsk-enshu/robot-programming/issues/168
