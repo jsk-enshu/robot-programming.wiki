@@ -77,4 +77,5 @@
     - Euslispのプログラム  
         - boxesの部分をboxes_redやboxes_blueに修正して起動する
 
-
+#その他
+- cam_shiftが
