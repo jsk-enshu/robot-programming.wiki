@@ -78,4 +78,5 @@
         - boxesの部分をboxes_redやboxes_blueに修正して起動する
 
 #その他
-- cam_shiftが
+- cam_shift.launchを上げて10秒くらいすると画面が暗くなる
+  - https://github.com/jsk-enshu/robot-programming/issues/108
