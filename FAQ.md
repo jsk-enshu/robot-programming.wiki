@@ -77,8 +77,8 @@
     - Euslispのプログラム  
         - boxesの部分をboxes_redやboxes_blueに修正して起動する
 
-#その他
-- cam_shift.launchを上げて10秒くらいすると画面が暗くなる
+#ロボットシステム関連
+- camshift.launchを上げて10秒くらいすると画面が暗くなる
   - https://github.com/jsk-enshu/robot-programming/issues/108
 - camshift.launchが立ち上がらない
   - https://github.com/jsk-enshu/robot-programming/issues/168
