@@ -68,16 +68,16 @@
     ```
     - プログラム実行方法
         - 赤色抽出
-        - hsi_outputはhsi_output_redとしてでる。boxes, debug_outputもredがつく  
+          - hsi_outputはhsi_output_redとしてでる。boxes, debug_outputもredがつく  
 `roslaunch dxl_armed_turtlebot hsi_color_filter.launch DEFAULT_NAMESPACE:=/camera/depth_registered INPUT:=points h_max:=30 h_min:=-10 FILTER_NAME_SUFFIX:=red`
         - 青色抽出
-        - さっきのと同じnodelet_managerで起動するのがポイント
-        - hsi_outputはhsi_output_blueとしてでる。boxes, debug_outputもredがつく  
+          - さっきのと同じnodelet_managerで起動するのがポイント
+          - hsi_outputはhsi_output_blueとしてでる。boxes, debug_outputもredがつく  
 `roslaunch dxl_armed_turtlebot hsi_color_filter.launch DEFAULT_NAMESPACE:=/camera/depth_registered INPUT:=points h_max:=-120 h_min:=-60 create_manager:=false FILTER_NAME_SUFFIX:=blue`  
     - Euslispのプログラム  
         - boxesの部分をboxes_redやboxes_blueに修正して起動する
 
-#ロボットシステム関連
+# ロボットシステム関連
 - camshift.launchを上げて10秒くらいすると画面が暗くなる
   - https://github.com/jsk-enshu/robot-programming/issues/108
 - camshift.launchが立ち上がらない
